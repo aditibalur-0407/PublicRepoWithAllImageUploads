@@ -5,7 +5,7 @@
 
 2. Relative path of file
    
-![Logo](./Images/communities.png)
+![Logo](./Images/communitieslogo.png)
 
 3. Absolute raw content URL
 
