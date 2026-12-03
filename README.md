@@ -9,11 +9,11 @@
 
 3. Absolute raw content URL
 
-![Communities logo](https://raw.githubusercontent.com/aditibalur-0407/RepoNovember24WithAllImageTypes/main/Images/communities.png)
+![Communities logo](https://raw.githubusercontent.com/aditibalur-0407/PublicRepoWithAllImageUploads/refs/heads/main/Images/communitieslogo.png)
    
 4. HTML <img> tag (with sizing attributes)
 
-<img src="./Images/communities.png" alt="CommunitiesLogo" width="600" />
+<img src="./Images/communitieslogo.png" alt="CommunitiesLogo" width="600" />
    
 
 5. Badges / dynamically generated images (shields.io)
@@ -28,4 +28,4 @@
 
 7. Video Embedd
 
-[![Watch the demo](./Images/communities.png)](https://youtube.com)
+[![Watch the demo](./Images/communitieslogo.png)](https://youtube.com)
